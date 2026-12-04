@@ -14,6 +14,7 @@ from collections import Counter, defaultdict
 AUJ = dt.date.today()
 HORIZON = AUJ + dt.timedelta(days=130)
 API = "https://www.data.gouv.fr/api/1/datasets/5b598be088ee387c0c353714/"
+csv.field_size_limit(10**8)  # certaines descriptions DATAtourisme dépassent la limite par défaut (128 Ko), comme dans lieux.py
 
 def get(url, essais=4):
     """Téléchargement avec nouvelles tentatives : une erreur passagère d'un serveur (504, connexion coupée)
