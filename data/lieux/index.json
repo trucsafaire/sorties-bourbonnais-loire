@@ -1,21 +1,21 @@
 {
-"source": "https://static.data.gouv.fr/resources/datatourisme-la-plateforme-nationale-des-donnees-touristiques/20261129-035031/datatourisme-place.csv",
-"total": 57125,
+"source": "https://static.data.gouv.fr/resources/datatourisme-la-plateforme-nationale-des-donnees-touristiques/cf247ad9-5bcd-4c8a-8f4d-f49f0803bca1/20261206-034943/datatourisme-place.csv",
+"total": 57152,
 "types": {
-"loisirs": 2673,
-"patrimoine": 38722,
-"musee": 5438,
-"office": 2638,
-"nature": 7654
+"loisirs": 2671,
+"musee": 5441,
+"patrimoine": 38720,
+"office": 2643,
+"nature": 7677
 },
 "departements": {
 "01": {
-"n": 347,
-"m": 118,
+"n": 346,
+"m": 117,
 "office": 21,
 "loisirs": 3,
 "musee": 23,
-"patrimoine": 251,
+"patrimoine": 250,
 "nature": 49
 },
 "02": {
@@ -28,27 +28,27 @@
 "nature": 29
 },
 "03": {
-"n": 551,
-"m": 218,
+"n": 547,
+"m": 216,
 "office": 14,
 "loisirs": 29,
 "musee": 55,
-"patrimoine": 383,
+"patrimoine": 379,
 "nature": 70
 },
 "04": {
-"n": 317,
-"m": 158,
+"n": 321,
+"m": 159,
 "office": 34,
 "loisirs": 6,
-"musee": 48,
-"patrimoine": 220,
+"musee": 50,
+"patrimoine": 222,
 "nature": 9
 },
 "05": {
-"n": 340,
-"m": 177,
-"office": 51,
+"n": 339,
+"m": 176,
+"office": 50,
 "loisirs": 8,
 "musee": 43,
 "patrimoine": 211,
@@ -60,8 +60,8 @@
 "office": 47,
 "loisirs": 16,
 "musee": 145,
-"patrimoine": 438,
-"nature": 87
+"patrimoine": 440,
+"nature": 85
 },
 "07": {
 "n": 171,
@@ -74,29 +74,29 @@
 },
 "08": {
 "n": 644,
-"m": 165,
+"m": 166,
 "office": 7,
 "musee": 27,
-"patrimoine": 539,
-"nature": 71
+"patrimoine": 540,
+"nature": 70
 },
 "09": {
 "n": 176,
 "m": 95,
-"office": 18,
+"office": 19,
 "loisirs": 10,
 "musee": 37,
-"patrimoine": 109,
+"patrimoine": 108,
 "nature": 2
 },
 "10": {
-"n": 655,
+"n": 668,
 "m": 202,
 "office": 15,
 "loisirs": 13,
 "musee": 38,
 "patrimoine": 521,
-"nature": 68
+"nature": 81
 },
 "11": {
 "n": 235,
@@ -108,66 +108,66 @@
 "nature": 33
 },
 "12": {
-"n": 1516,
-"m": 584,
+"n": 1517,
+"m": 583,
 "office": 55,
 "loisirs": 66,
-"musee": 159,
-"patrimoine": 1075,
-"nature": 161
+"musee": 162,
+"patrimoine": 1072,
+"nature": 162
 },
 "13": {
 "n": 2038,
-"m": 1024,
+"m": 1023,
 "office": 69,
-"loisirs": 37,
-"musee": 369,
-"patrimoine": 1261,
-"nature": 302
+"loisirs": 38,
+"musee": 368,
+"patrimoine": 1258,
+"nature": 305
 },
 "14": {
-"n": 719,
-"m": 284,
+"n": 715,
+"m": 281,
 "office": 36,
-"loisirs": 12,
+"loisirs": 11,
 "musee": 64,
-"patrimoine": 471,
-"nature": 136
+"patrimoine": 466,
+"nature": 138
 },
 "15": {
 "n": 376,
-"m": 99,
+"m": 100,
 "office": 20,
 "loisirs": 4,
-"musee": 29,
-"patrimoine": 312,
+"musee": 30,
+"patrimoine": 311,
 "nature": 11
 },
 "16": {
-"n": 312,
-"m": 113,
+"n": 311,
+"m": 111,
 "office": 18,
 "loisirs": 12,
-"musee": 30,
+"musee": 29,
 "patrimoine": 248,
 "nature": 4
 },
 "17": {
-"n": 872,
+"n": 874,
 "m": 339,
 "office": 41,
-"loisirs": 30,
-"musee": 66,
-"patrimoine": 638,
+"loisirs": 31,
+"musee": 65,
+"patrimoine": 640,
 "nature": 97
 },
 "18": {
-"n": 287,
-"m": 166,
+"n": 282,
+"m": 175,
 "office": 18,
-"loisirs": 15,
-"musee": 76,
-"patrimoine": 146,
+"loisirs": 14,
+"musee": 78,
+"patrimoine": 140,
 "nature": 32
 },
 "19": {
@@ -180,84 +180,84 @@
 "nature": 135
 },
 "21": {
-"n": 757,
-"m": 337,
+"n": 756,
+"m": 338,
 "office": 35,
 "loisirs": 43,
 "musee": 49,
-"patrimoine": 608,
-"nature": 22
+"patrimoine": 609,
+"nature": 20
 },
 "22": {
-"n": 986,
-"m": 92,
-"office": 35,
-"loisirs": 12,
-"musee": 18,
+"n": 987,
+"m": 93,
+"office": 36,
+"loisirs": 13,
+"musee": 17,
 "patrimoine": 610,
 "nature": 311
 },
 "23": {
-"n": 541,
+"n": 542,
 "m": 156,
 "office": 12,
 "loisirs": 24,
 "musee": 24,
-"patrimoine": 387,
-"nature": 94
+"patrimoine": 389,
+"nature": 93
 },
 "24": {
 "n": 777,
-"m": 457,
+"m": 456,
 "office": 54,
 "loisirs": 69,
-"musee": 97,
-"patrimoine": 474,
+"musee": 95,
+"patrimoine": 476,
 "nature": 83
 },
 "25": {
-"n": 530,
+"n": 533,
 "m": 301,
 "office": 17,
 "loisirs": 35,
-"musee": 58,
-"patrimoine": 413,
-"nature": 7
+"musee": 57,
+"patrimoine": 414,
+"nature": 10
 },
 "26": {
-"n": 910,
-"m": 350,
+"n": 914,
+"m": 354,
 "office": 31,
 "loisirs": 23,
 "musee": 103,
-"patrimoine": 657,
+"patrimoine": 661,
 "nature": 96
 },
 "27": {
-"n": 268,
-"m": 146,
+"n": 267,
+"m": 145,
 "office": 20,
 "loisirs": 4,
 "musee": 41,
-"patrimoine": 150,
-"nature": 53
+"patrimoine": 148,
+"nature": 54
 },
 "28": {
-"n": 152,
-"m": 93,
+"n": 153,
+"m": 101,
 "office": 17,
 "loisirs": 9,
-"musee": 29,
-"patrimoine": 70,
-"nature": 27
+"musee": 30,
+"patrimoine": 71,
+"nature": 26
 },
 "29": {
-"n": 830,
+"n": 819,
 "m": 143,
 "office": 74,
 "loisirs": 10,
-"musee": 28,
-"patrimoine": 498,
+"musee": 27,
+"patrimoine": 488,
 "nature": 220
 },
 "2A": {
@@ -269,205 +269,205 @@
 "nature": 15
 },
 "2B": {
-"n": 74,
+"n": 75,
 "m": 40,
 "office": 20,
 "loisirs": 1,
 "musee": 7,
 "patrimoine": 37,
-"nature": 9
+"nature": 10
 },
 "30": {
 "n": 1025,
 "m": 353,
 "office": 25,
 "loisirs": 23,
-"musee": 63,
-"patrimoine": 820,
-"nature": 94
+"musee": 62,
+"patrimoine": 822,
+"nature": 93
 },
 "31": {
-"n": 11,
+"n": 8,
 "m": 0,
-"nature": 11
+"nature": 8
 },
 "32": {
 "n": 443,
 "m": 98,
 "office": 23,
 "loisirs": 5,
-"musee": 27,
-"patrimoine": 385,
+"musee": 26,
+"patrimoine": 386,
 "nature": 3
 },
 "33": {
-"n": 1494,
-"m": 683,
+"n": 1495,
+"m": 684,
 "office": 69,
-"loisirs": 42,
-"musee": 49,
-"patrimoine": 1158,
+"loisirs": 43,
+"musee": 50,
+"patrimoine": 1157,
 "nature": 176
 },
 "34": {
-"n": 772,
-"m": 561,
-"office": 44,
+"n": 769,
+"m": 550,
+"office": 43,
 "loisirs": 45,
-"musee": 140,
-"patrimoine": 293,
-"nature": 250
+"musee": 138,
+"patrimoine": 294,
+"nature": 249
 },
 "35": {
-"n": 436,
-"m": 90,
+"n": 454,
+"m": 95,
 "office": 21,
 "loisirs": 23,
 "musee": 15,
-"patrimoine": 249,
-"nature": 128
+"patrimoine": 269,
+"nature": 126
 },
 "36": {
-"n": 333,
-"m": 132,
+"n": 328,
+"m": 155,
 "office": 19,
 "loisirs": 10,
-"musee": 61,
-"patrimoine": 163,
+"musee": 62,
+"patrimoine": 157,
 "nature": 80
 },
 "37": {
-"n": 319,
-"m": 161,
+"n": 316,
+"m": 159,
 "office": 23,
 "loisirs": 18,
-"musee": 55,
-"patrimoine": 202,
+"musee": 53,
+"patrimoine": 201,
 "nature": 21
 },
 "38": {
-"n": 674,
-"m": 355,
+"n": 675,
+"m": 356,
 "office": 51,
 "loisirs": 17,
 "musee": 129,
-"patrimoine": 463,
+"patrimoine": 464,
 "nature": 14
 },
 "39": {
-"n": 530,
-"m": 322,
+"n": 528,
+"m": 321,
 "office": 26,
 "loisirs": 27,
-"musee": 47,
-"patrimoine": 417,
-"nature": 13
+"musee": 48,
+"patrimoine": 416,
+"nature": 11
 },
 "40": {
-"n": 809,
-"m": 381,
+"n": 810,
+"m": 383,
 "office": 40,
-"loisirs": 43,
+"loisirs": 44,
 "musee": 81,
 "patrimoine": 475,
 "nature": 170
 },
 "41": {
 "n": 197,
-"m": 124,
+"m": 132,
 "office": 16,
 "loisirs": 9,
 "musee": 47,
-"patrimoine": 99,
-"nature": 26
+"patrimoine": 98,
+"nature": 27
 },
 "42": {
-"n": 490,
-"m": 228,
+"n": 487,
+"m": 225,
 "office": 26,
-"loisirs": 12,
-"musee": 49,
-"patrimoine": 396,
+"loisirs": 13,
+"musee": 48,
+"patrimoine": 393,
 "nature": 7
 },
 "43": {
-"n": 613,
+"n": 614,
 "m": 211,
 "office": 22,
 "loisirs": 3,
-"musee": 55,
-"patrimoine": 429,
+"musee": 54,
+"patrimoine": 431,
 "nature": 104
 },
 "44": {
 "n": 1221,
-"m": 569,
+"m": 574,
 "office": 40,
 "loisirs": 120,
 "patrimoine": 715,
 "nature": 346
 },
 "45": {
-"n": 686,
-"m": 239,
-"office": 27,
+"n": 672,
+"m": 266,
+"office": 26,
 "loisirs": 23,
-"musee": 78,
-"patrimoine": 496,
+"musee": 76,
+"patrimoine": 485,
 "nature": 62
 },
 "46": {
-"n": 311,
-"m": 231,
+"n": 312,
+"m": 232,
 "office": 32,
 "loisirs": 20,
-"musee": 42,
+"musee": 43,
 "patrimoine": 185,
 "nature": 32
 },
 "47": {
-"n": 575,
-"m": 314,
+"n": 573,
+"m": 313,
 "office": 27,
-"loisirs": 41,
+"loisirs": 40,
 "musee": 61,
 "patrimoine": 365,
-"nature": 81
+"nature": 80
 },
 "48": {
-"n": 571,
-"m": 219,
+"n": 572,
+"m": 220,
 "office": 38,
 "loisirs": 10,
 "musee": 19,
-"patrimoine": 332,
-"nature": 172
+"patrimoine": 334,
+"nature": 171
 },
 "49": {
 "n": 800,
-"m": 282,
+"m": 285,
 "office": 19,
 "loisirs": 57,
 "patrimoine": 665,
 "nature": 59
 },
 "50": {
-"n": 403,
+"n": 404,
 "m": 218,
 "office": 36,
 "loisirs": 10,
 "musee": 51,
 "patrimoine": 218,
-"nature": 88
+"nature": 89
 },
 "51": {
 "n": 381,
 "m": 241,
 "office": 6,
-"loisirs": 13,
+"loisirs": 15,
 "musee": 44,
-"patrimoine": 272,
-"nature": 46
+"patrimoine": 269,
+"nature": 47
 },
 "52": {
 "n": 2567,
@@ -479,10 +479,10 @@
 "nature": 185
 },
 "53": {
-"n": 263,
-"m": 132,
+"n": 262,
+"m": 133,
 "office": 14,
-"patrimoine": 219,
+"patrimoine": 218,
 "nature": 30
 },
 "54": {
@@ -500,44 +500,44 @@
 "office": 13,
 "loisirs": 16,
 "musee": 6,
-"patrimoine": 455,
-"nature": 68
+"patrimoine": 457,
+"nature": 66
 },
 "56": {
-"n": 734,
-"m": 86,
+"n": 730,
+"m": 87,
 "office": 35,
-"loisirs": 9,
+"loisirs": 10,
 "musee": 30,
-"patrimoine": 405,
-"nature": 255
+"patrimoine": 399,
+"nature": 256
 },
 "57": {
-"n": 1188,
-"m": 661,
+"n": 1187,
+"m": 660,
 "office": 23,
 "loisirs": 61,
-"musee": 13,
+"musee": 12,
 "patrimoine": 918,
 "nature": 173
 },
 "58": {
-"n": 383,
-"m": 188,
+"n": 381,
+"m": 187,
 "office": 24,
 "loisirs": 23,
 "musee": 36,
-"patrimoine": 293,
-"nature": 7
+"patrimoine": 292,
+"nature": 6
 },
 "59": {
-"n": 1086,
-"m": 399,
+"n": 1093,
+"m": 403,
 "office": 11,
-"loisirs": 17,
-"musee": 173,
-"patrimoine": 833,
-"nature": 52
+"loisirs": 18,
+"musee": 174,
+"patrimoine": 831,
+"nature": 59
 },
 "60": {
 "n": 246,
@@ -567,105 +567,105 @@
 "nature": 220
 },
 "63": {
-"n": 414,
-"m": 215,
+"n": 418,
+"m": 220,
 "office": 33,
 "loisirs": 15,
-"musee": 56,
-"patrimoine": 286,
-"nature": 24
+"musee": 60,
+"patrimoine": 287,
+"nature": 23
 },
 "64": {
-"n": 733,
-"m": 458,
+"n": 735,
+"m": 457,
 "office": 45,
 "loisirs": 53,
-"musee": 109,
+"musee": 110,
 "patrimoine": 374,
-"nature": 152
+"nature": 153
 },
 "66": {
-"n": 360,
+"n": 359,
 "m": 248,
 "office": 45,
 "loisirs": 18,
-"patrimoine": 181,
+"patrimoine": 180,
 "nature": 116
 },
 "67": {
-"n": 1821,
-"m": 900,
+"n": 1822,
+"m": 901,
 "office": 35,
 "loisirs": 161,
 "musee": 102,
 "patrimoine": 1404,
-"nature": 119
+"nature": 120
 },
 "68": {
-"n": 1408,
-"m": 835,
+"n": 1429,
+"m": 846,
 "office": 24,
-"loisirs": 93,
-"musee": 75,
-"patrimoine": 1084,
-"nature": 132
+"loisirs": 94,
+"musee": 76,
+"patrimoine": 1098,
+"nature": 137
 },
 "69": {
 "n": 644,
 "m": 346,
 "office": 19,
-"loisirs": 7,
-"musee": 157,
-"patrimoine": 446,
-"nature": 15
+"loisirs": 8,
+"musee": 159,
+"patrimoine": 442,
+"nature": 16
 },
 "70": {
 "n": 331,
 "m": 188,
 "office": 17,
 "loisirs": 18,
-"musee": 34,
-"patrimoine": 256,
-"nature": 6
+"musee": 33,
+"patrimoine": 258,
+"nature": 5
 },
 "71": {
-"n": 978,
-"m": 431,
-"office": 38,
+"n": 979,
+"m": 432,
+"office": 39,
 "loisirs": 60,
-"musee": 94,
-"patrimoine": 773,
-"nature": 13
+"musee": 93,
+"patrimoine": 775,
+"nature": 12
 },
 "72": {
-"n": 572,
-"m": 198,
+"n": 575,
+"m": 199,
 "office": 16,
-"loisirs": 52,
-"patrimoine": 443,
+"loisirs": 53,
+"patrimoine": 445,
 "nature": 61
 },
 "73": {
-"n": 678,
-"m": 328,
-"office": 79,
+"n": 686,
+"m": 336,
+"office": 86,
 "loisirs": 16,
 "musee": 61,
-"patrimoine": 438,
+"patrimoine": 439,
 "nature": 84
 },
 "74": {
-"n": 828,
-"m": 398,
-"office": 56,
-"loisirs": 30,
+"n": 825,
+"m": 397,
+"office": 55,
+"loisirs": 29,
 "musee": 91,
-"patrimoine": 511,
+"patrimoine": 510,
 "nature": 140
 },
 "75": {
 "n": 766,
-"m": 503,
+"m": 504,
 "office": 1,
 "loisirs": 42,
 "musee": 216,
@@ -673,40 +673,40 @@
 "nature": 8
 },
 "76": {
-"n": 557,
-"m": 280,
+"n": 558,
+"m": 281,
 "office": 27,
 "loisirs": 17,
-"musee": 65,
-"patrimoine": 300,
-"nature": 148
+"musee": 67,
+"patrimoine": 297,
+"nature": 150
 },
 "77": {
-"n": 321,
-"m": 136,
-"office": 15,
-"loisirs": 16,
-"musee": 62,
-"patrimoine": 215,
+"n": 323,
+"m": 133,
+"office": 14,
+"loisirs": 14,
+"musee": 61,
+"patrimoine": 221,
 "nature": 13
 },
 "78": {
-"n": 285,
-"m": 157,
+"n": 284,
+"m": 156,
 "office": 11,
 "loisirs": 21,
-"musee": 56,
+"musee": 55,
 "patrimoine": 194,
 "nature": 3
 },
 "79": {
-"n": 641,
-"m": 364,
+"n": 640,
+"m": 363,
 "office": 13,
-"loisirs": 59,
-"musee": 44,
+"loisirs": 57,
+"musee": 43,
 "patrimoine": 457,
-"nature": 68
+"nature": 70
 },
 "80": {
 "n": 376,
@@ -736,13 +736,13 @@
 "nature": 7
 },
 "83": {
-"n": 1104,
-"m": 688,
+"n": 1105,
+"m": 689,
 "office": 74,
 "loisirs": 23,
-"musee": 234,
-"patrimoine": 548,
-"nature": 225
+"musee": 235,
+"patrimoine": 547,
+"nature": 226
 },
 "84": {
 "n": 413,
@@ -758,34 +758,34 @@
 "m": 293,
 "office": 54,
 "loisirs": 65,
-"patrimoine": 296,
-"nature": 121
+"patrimoine": 297,
+"nature": 120
 },
 "86": {
-"n": 468,
+"n": 469,
 "m": 254,
 "office": 31,
 "loisirs": 59,
 "musee": 46,
-"patrimoine": 260,
+"patrimoine": 261,
 "nature": 72
 },
 "87": {
-"n": 701,
+"n": 702,
 "m": 348,
 "office": 19,
-"loisirs": 52,
+"loisirs": 51,
 "musee": 70,
 "patrimoine": 467,
-"nature": 93
+"nature": 95
 },
 "88": {
-"n": 850,
-"m": 524,
+"n": 845,
+"m": 519,
 "office": 37,
-"loisirs": 44,
-"musee": 6,
-"patrimoine": 482,
+"loisirs": 40,
+"musee": 7,
+"patrimoine": 480,
 "nature": 281
 },
 "89": {
@@ -798,21 +798,20 @@
 "nature": 7
 },
 "90": {
-"n": 45,
+"n": 44,
 "m": 32,
 "office": 1,
 "loisirs": 8,
 "musee": 8,
-"patrimoine": 27,
-"nature": 1
+"patrimoine": 27
 },
 "91": {
 "n": 377,
 "m": 172,
 "office": 8,
-"loisirs": 16,
+"loisirs": 14,
 "musee": 34,
-"patrimoine": 318,
+"patrimoine": 320,
 "nature": 1
 },
 "92": {
@@ -842,13 +841,13 @@
 "nature": 4
 },
 "95": {
-"n": 155,
-"m": 110,
+"n": 157,
+"m": 112,
 "office": 10,
 "loisirs": 13,
-"musee": 34,
-"patrimoine": 95,
-"nature": 3
+"musee": 35,
+"patrimoine": 97,
+"nature": 2
 },
 "971": {
 "n": 22,
