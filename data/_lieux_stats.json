@@ -119,7 +119,7 @@
   "98": 117,
   "?": 5
  },
- "avec_horaires_osm": 6247,
+ "avec_horaires_osm": 6238,
  "avec_periodes": 0,
  "colonnes": [
   "Nom_du_POI",
@@ -1295,5 +1295,7 @@
    "Pond",
    316
   ]
- ]
+ ],
+ "osm_en_cache": 16941,
+ "osm_carreaux": "53/53"
 }
