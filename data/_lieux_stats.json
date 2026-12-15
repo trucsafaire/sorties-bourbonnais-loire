@@ -120,7 +120,7 @@
   "98": 117,
   "?": 5
  },
- "avec_horaires_osm": 6351,
+ "avec_horaires_osm": 6353,
  "avec_periodes": 0,
  "colonnes": [
   "Nom_du_POI",
@@ -1297,6 +1297,6 @@
    316
   ]
  ],
- "osm_en_cache": 17135,
+ "osm_en_cache": 17143,
  "osm_carreaux": "53/53"
 }
