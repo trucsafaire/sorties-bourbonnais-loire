@@ -154,7 +154,7 @@
         L = L.filter(function (e) { return types.indexOf(e.cat) >= 0 && (e.e || e.s) >= du && e.s <= au && (!p.gratuit || e.g) && dedans(e) && (!commune || sansAccent(e.w) === commune) &&
           (!mot || sansAccent(e.t + " " + (e.d || "") + " " + (e.lieu || "")).indexOf(mot) >= 0); });
         var deb = function (e) { return e.s < du ? du : e.s; }, longue = function (e) { return (Date.parse(e.e || e.s) - Date.parse(e.s)) > 14 * 864e5; };
-        L.sort(function (a, b) { return (longue(a) - longue(b)) || (p.tri === "distance" ? dist(a) - dist(b) : 0) || (deb(a) < deb(b) ? -1 : deb(a) > deb(b) ? 1 : (a.h || "99") < (b.h || "99") ? -1 : 1); });
+        L.sort(function (a, b) { return (p.tri === "distance" ? dist(a) - dist(b) : 0) || (longue(a) - longue(b)) || (deb(a) < deb(b) ? -1 : deb(a) > deb(b) ? 1 : (a.h || "99") < (b.h || "99") ? -1 : 1); });
         var n = L.length; L = L.slice((page - 1) * limite, page * limite);
         return rep({ total: n, page: page, limite: limite, du: du, au: au, resultats: L.map(function (e) { return { id: e.id, titre: e.t, type: e.cat, debut: e.s, fin: e.e || e.s, heure: e.h || "",
           autres_dates: e.n || 0, commune: e.w, departement: e.z, lieu: e.lieu || "", description: e.d || "", lien: e.u || "", billetterie: e.b || "", image: e.img || "",

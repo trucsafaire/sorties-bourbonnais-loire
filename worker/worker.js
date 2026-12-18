@@ -198,7 +198,7 @@ async function api(req, env, url, p, ctx) {
     E = E.filter(e => types.includes(e.cat) && (e.e || e.s) >= du && e.s <= au && (!gratuit || e.g) && dansZone(e) && (!commune || sansAccent(e.w) === commune) &&
       (!mot || sansAccent(e.t + " " + (e.d || "") + " " + (e.lieu || "")).includes(mot)));
     const deb = e => (e.s < du ? du : e.s), longue = e => (Date.parse(e.e || e.s) - Date.parse(e.s)) > 14 * 864e5;
-    E.sort((a, b) => (longue(a) - longue(b)) || (parDistance ? dist(a) - dist(b) : 0) || (deb(a) < deb(b) ? -1 : deb(a) > deb(b) ? 1 : (a.h || "99") < (b.h || "99") ? -1 : 1));
+    E.sort((a, b) => (parDistance ? dist(a) - dist(b) : 0) || (longue(a) - longue(b)) || (deb(a) < deb(b) ? -1 : deb(a) > deb(b) ? 1 : (a.h || "99") < (b.h || "99") ? -1 : 1));
     const total = E.length; E = E.slice((page - 1) * limite, page * limite);
     return rep({ total, page, limite, du, au, resultats: E.map(e => ({ id: e.id, titre: e.t, type: e.cat, debut: e.s, fin: e.e || e.s, heure: e.h || "",
       autres_dates: e.n || 0, commune: e.w, departement: e.z, lieu: e.lieu || "", description: e.d || "", lien: lienSur(e.u), billetterie: lienSur(e.b), image: imageSure(e.img),
