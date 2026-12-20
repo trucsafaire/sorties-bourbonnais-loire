@@ -1,126 +1,125 @@
 {
  "retenus_par_type": {
-  "patrimoine": 40081,
-  "loisirs": 2703,
-  "musee": 5464,
-  "nature": 7746,
-  "office": 2655
+  "patrimoine": 29740,
+  "musee": 3546,
+  "office": 1816,
+  "nature": 6446,
+  "loisirs": 2339
  },
  "ecartes": {
-  "type non retenu": 579419,
-  "hébergement, restauration, commerce": 4474,
-  "bibliothèque, salle, cinéma": 4231,
-  "agence ou commerce classé office": 1856,
-  "doublon": 29914,
-  "sans commune ou hors zone": 124,
-  "identifiant rendu unique": 16,
-  "position replacée au centre de la commune": 7,
+  "type non retenu": 571429,
+  "bibliothèque, salle, cinéma": 2200,
+  "hébergement, restauration, commerce": 4708,
+  "agence ou commerce classé office": 1559,
+  "doublon": 42282,
+  "sans commune ou hors zone": 4,
+  "identifiant rendu unique": 3,
+  "position replacée au centre de la commune": 5,
   "position hors du département": 1
  },
  "lignes_source_par_departement": {
-  "01": 355,
-  "02": 177,
-  "03": 549,
-  "04": 322,
-  "05": 338,
-  "06": 738,
-  "07": 171,
+  "01": 6,
+  "02": 304,
+  "03": 34,
+  "04": 6,
+  "05": 16,
+  "06": 9,
+  "07": 14,
   "08": 760,
-  "09": 177,
+  "09": 5,
   "10": 674,
-  "11": 232,
-  "12": 1566,
-  "13": 2046,
-  "14": 20345,
-  "15": 381,
-  "16": 314,
-  "17": 885,
-  "18": 273,
-  "19": 833,
-  "21": 759,
-  "22": 1019,
+  "11": 234,
+  "12": 1557,
+  "13": 2044,
+  "14": 15961,
+  "15": 12,
+  "16": 2,
+  "17": 9,
+  "18": 271,
+  "19": 827,
+  "21": 755,
+  "22": 1005,
   "23": 548,
-  "24": 779,
-  "25": 533,
-  "26": 909,
-  "27": 268,
-  "28": 153,
-  "29": 832,
-  "2A": 65,
-  "2B": 81,
-  "30": 1230,
-  "31": 772,
-  "32": 446,
-  "33": 1507,
-  "34": 764,
-  "35": 483,
-  "36": 322,
-  "37": 301,
-  "38": 681,
-  "39": 530,
-  "40": 818,
+  "24": 781,
+  "25": 535,
+  "26": 23,
+  "27": 275,
+  "28": 148,
+  "29": 816,
+  "2A": 25,
+  "2B": 21,
+  "30": 14,
+  "31": 769,
+  "32": 9,
+  "33": 1504,
+  "34": 790,
+  "35": 485,
+  "36": 312,
+  "37": 291,
+  "38": 21,
+  "39": 529,
+  "40": 819,
   "41": 202,
-  "42": 488,
-  "43": 776,
+  "42": 7,
+  "43": 9,
   "44": 1252,
-  "45": 663,
+  "45": 652,
   "46": 316,
-  "47": 576,
-  "48": 587,
-  "49": 804,
-  "50": 9584,
+  "47": 578,
+  "48": 583,
+  "49": 805,
+  "50": 9455,
   "51": 382,
-  "52": 2570,
-  "53": 296,
-  "54": 689,
-  "55": 600,
-  "56": 741,
-  "57": 1752,
-  "58": 384,
-  "59": 1173,
-  "60": 250,
-  "61": 284,
-  "62": 1056,
-  "63": 419,
-  "64": 739,
+  "52": 2571,
+  "53": 294,
+  "54": 687,
+  "55": 599,
+  "56": 740,
+  "57": 1754,
+  "58": 380,
+  "59": 397,
+  "60": 249,
+  "61": 297,
+  "62": 1345,
+  "63": 20,
+  "64": 740,
   "65": 4,
-  "66": 355,
-  "67": 1834,
-  "68": 1441,
-  "69": 643,
+  "66": 354,
+  "67": 1797,
+  "68": 1425,
+  "69": 2,
   "70": 330,
-  "71": 984,
-  "72": 578,
-  "73": 720,
-  "74": 827,
-  "75": 847,
-  "76": 561,
-  "77": 330,
-  "78": 296,
-  "79": 641,
-  "80": 380,
-  "81": 342,
-  "82": 52,
-  "83": 1118,
-  "84": 423,
-  "85": 537,
-  "86": 474,
+  "71": 980,
+  "72": 581,
+  "73": 17,
+  "74": 12,
+  "75": 640,
+  "76": 17676,
+  "77": 31,
+  "78": 31,
+  "79": 642,
+  "80": 695,
+  "81": 30,
+  "82": 9,
+  "83": 27,
+  "84": 26,
+  "85": 538,
+  "86": 475,
   "87": 706,
-  "88": 907,
-  "89": 234,
+  "88": 911,
+  "89": 237,
   "90": 47,
-  "91": 382,
-  "92": 132,
-  "93": 117,
-  "94": 174,
-  "95": 161,
-  "971": 22,
+  "91": 35,
+  "92": 37,
+  "93": 28,
+  "94": 20,
+  "95": 18,
   "972": 82,
-  "974": 365,
-  "98": 117,
-  "?": 5
+  "974": 193,
+  "98": 1,
+  "?": 2
  },
- "avec_horaires_osm": 6354,
+ "avec_horaires_osm": 4606,
  "avec_periodes": 0,
  "colonnes": [
   "Nom_du_POI",
@@ -145,1112 +144,1080 @@
    "#http://www.longwy-tourisme.com/"
   ],
   [
-   "Accueil de loisirs",
-   "#https://www.labresse.fr/fr/pages/18-centres-aeres"
-  ],
-  [
-   "Thibaut Michel",
-   "#http://www.reserve-cherine.fr/"
-  ],
-  [
    "Destination Nancy - Office de Tourisme",
    "#http://www.destination-nancy.com/tourisme/"
   ],
   [
-   "Office de Tourisme Ouest Aveyron - Bureau de Villeneuve",
-   "Office de Tourisme Ouest Aveyron - Bureau de Villeneuve#https://www.bastides-gorges-aveyron.fr/<>https://www.facebook.com/bastides.et.gorges.de.laveyron"
+   "Accueil de loisirs",
+   "#https://www.labresse.fr/fr/pages/18-centres-aeres"
   ],
   [
-   "OFFICE DE TOURISME DU MINERVOIS AU CAROUX EN HAUT LANGUEDOC - MINERVE",
-   "OFFICE DE TOURISME DU MINERVOIS AU CAROUX EN HAUT LANGUEDOC - MINERVE#https://www.minervois-caroux.com/|OFFICE DE TOURISME DU MINERVOIS AU CAROUX EN HAUT LANGUEDOC - MINERVE#https://www.minervois-caroux.com/fr/reservation.html"
+   "Office de Tourisme Coeur de Bastides - bureau d’information touristique de Monflanquin / Musée des Bastides",
+   "Office de Tourisme Coeur de Bastides - bureau d’information touristique de Monflanquin / Musée des Bastides#http://www.coeurdebastides.com/<>http://www.monflanquin-museedesbastides.com/"
   ],
   [
-   "OFFICE DE TOURISME ET DES CONGRES MONTPELLIER MEDITERRANEE METROPOLE",
-   "OFFICE DE TOURISME ET DES CONGRES MONTPELLIER MEDITERRANEE METROPOLE#https://www.montpellier-tourisme.fr/|OFFICE DE TOURISME ET DES CONGRES MONTPELLIER MEDITERRANEE METROPOLE#https://www.montpellier-tourisme.fr/pratique/reserver-vos-activites-hebergement/"
+   "Office de Tourisme Coeur de Bastides",
+   "Office de Tourisme Coeur de Bastides#http://www.coeurdebastides.com/"
   ],
   [
-   "Tour de Baugy - Accueil saisonnier de l'office de tourisme du Val de Sully",
-   "#https://www.tourisme-valdesully.fr/"
+   "Office de tourisme Destination Brenne",
+   "#http://www.destination-brenne.fr/<>https://fr-fr.facebook.com/destinationbrenne/<>https://www.instagram.com/destinationbrenne/"
+  ],
+  [
+   "Valérie Le Mercier",
+   "#"
+  ],
+  [
+   "Théo Matignon",
+   "#"
   ]
  ],
  "classes_gardees": [
   [
    "PlaceOfInterest",
-   58649
+   43887
   ],
   [
    "PointOfInterest",
-   58649
+   43887
   ],
   [
    "CulturalSite",
-   44157
-  ],
-  [
-   "ReligiousSite",
-   9803
-  ],
-  [
-   "LocalBusiness",
-   9424
-  ],
-  [
-   "Museum",
-   8118
+   32754
   ],
   [
    "NaturalHeritage",
-   7999
+   6930
   ],
   [
    "Landform",
-   7999
+   6930
   ],
   [
-   "SportsAndLeisurePlace",
-   6162
+   "ReligiousSite",
+   6477
   ],
   [
-   "Church",
-   5321
+   "LocalBusiness",
+   6293
   ],
   [
-   "TouristInformationCenter",
-   5310
+   "Museum",
+   5992
   ],
   [
    "RemarkableBuilding",
-   4990
+   4040
   ],
   [
-   "CityHeritage",
-   4896
+   "SportsAndLeisurePlace",
+   3985
   ],
   [
    "TechnicalHeritage",
-   4774
+   3831
+  ],
+  [
+   "TouristInformationCenter",
+   3632
+  ],
+  [
+   "CityHeritage",
+   3237
+  ],
+  [
+   "Church",
+   2999
   ],
   [
    "ParkAndGarden",
-   3543
+   2594
   ],
   [
    "Park",
-   3543
-  ],
-  [
-   "LocalTouristOffice",
-   2457
-  ],
-  [
-   "Store",
-   2417
+   2594
   ],
   [
    "Product",
-   2194
+   2168
+  ],
+  [
+   "LocalTouristOffice",
+   1678
   ],
   [
    "Castle",
-   1810
-  ],
-  [
-   "ArtGalleryOrExhibitionGallery",
-   1421
-  ],
-  [
-   "Beach",
-   1392
-  ],
-  [
-   "Chapel",
-   1355
-  ],
-  [
-   "RemembranceSite",
-   1325
+   1359
   ],
   [
    "LeisureComplex",
-   1292
+   1203
+  ],
+  [
+   "RemembranceSite",
+   1038
   ],
   [
    "ThemePark",
-   1127
+   988
   ],
   [
    "AmusementPark",
-   1127
-  ],
-  [
-   "DefenceSite",
-   1109
-  ],
-  [
-   "PointOfView",
-   1026
-  ],
-  [
-   "ArcheologicalSite",
-   955
-  ],
-  [
-   "EntertainmentAndEvent",
-   950
-  ],
-  [
-   "Event",
-   950
+   988
   ],
   [
    "RemarkableHouse",
-   915
+   909
+  ],
+  [
+   "PointOfView",
+   882
+  ],
+  [
+   "EntertainmentAndEvent",
+   868
+  ],
+  [
+   "Event",
+   868
+  ],
+  [
+   "Beach",
+   828
   ],
   [
    "ActivityProvider",
-   788
+   798
   ],
   [
-   "InterpretationCentre",
-   713
+   "Chapel",
+   790
   ],
   [
-   "Forest",
-   622
+   "DefenceSite",
+   768
   ],
   [
-   "TeachingFarm",
-   614
+   "Store",
+   715
   ],
   [
    "LeisureSportActivityProvider",
-   594
+   604
   ],
   [
-   "Transport",
-   570
+   "Forest",
+   603
   ],
   [
-   "IndustrialSite",
-   555
+   "ArcheologicalSite",
+   587
+  ],
+  [
+   "ArtGalleryOrExhibitionGallery",
+   557
   ],
   [
    "TastingProvider",
-   550
+   548
   ],
   [
-   "Ruins",
-   544
+   "InterpretationCentre",
+   539
   ],
   [
-   "Calvary",
-   514
+   "TeachingFarm",
+   485
   ],
   [
    "CulturalEvent",
-   503
+   468
   ],
   [
-   "RiverPort",
-   495
-  ],
-  [
-   "Fountain",
-   480
-  ],
-  [
-   "Farm",
-   478
-  ],
-  [
-   "WashHouse",
-   430
+   "IndustrialSite",
+   459
   ],
   [
    "Lake",
-   417
-  ],
-  [
-   "CivicStructure",
-   380
-  ],
-  [
-   "MilitaryCemetery",
-   377
-  ],
-  [
-   "PlayArea",
-   367
+   407
   ],
   [
    "Swamp",
-   367
+   371
   ],
   [
-   "Bridge",
+   "CivicStructure",
    359
   ],
   [
-   "Zoo",
-   341
+   "Calvary",
+   358
   ],
   [
-   "ZooAnimalPark",
-   341
+   "WashHouse",
+   357
   ],
   [
-   "Mill",
-   340
+   "Fountain",
+   351
+  ],
+  [
+   "PlayArea",
+   347
   ],
   [
    "Practice",
-   336
+   331
   ],
   [
    "Producer",
-   326
+   325
   ],
   [
-   "Pond",
+   "Transport",
    315
   ],
   [
-   "River",
-   309
-  ],
-  [
-   "SaleEvent",
-   306
-  ],
-  [
    "Visit",
-   302
+   312
   ],
   [
-   "Abbey",
-   292
+   "MilitaryCemetery",
+   301
   ],
   [
-   "FortifiedCastle",
-   286
+   "Pond",
+   297
   ],
   [
-   "Marina",
-   281
-  ],
-  [
-   "ShowEvent",
-   271
+   "Ruins",
+   272
   ],
   [
    "FortifiedSet",
    269
   ],
   [
-   "Tower",
-   257
+   "Farm",
+   263
   ],
   [
-   "District",
-   236
+   "River",
+   261
   ],
   [
-   "CaveSinkholeOrAven",
-   228
+   "ShowEvent",
+   260
   ],
   [
-   "Cathedral",
-   216
+   "Zoo",
+   259
   ],
   [
-   "Cirque",
-   216
+   "ZooAnimalPark",
+   259
   ],
   [
    "NaturalCuriosity",
-   214
+   254
   ],
   [
-   "CircusPlace",
-   205
+   "RiverPort",
+   248
+  ],
+  [
+   "SaleEvent",
+   246
+  ],
+  [
+   "FortifiedCastle",
+   239
+  ],
+  [
+   "CaveSinkholeOrAven",
+   222
+  ],
+  [
+   "Abbey",
+   217
+  ],
+  [
+   "Cathedral",
+   217
   ],
   [
    "CulturalActivityProvider",
    204
   ],
   [
+   "Mill",
+   199
+  ],
+  [
+   "Cirque",
+   195
+  ],
+  [
+   "CircusPlace",
+   186
+  ],
+  [
+   "Tower",
+   185
+  ],
+  [
+   "Bridge",
+   162
+  ],
+  [
+   "Bocage",
+   156
+  ],
+  [
    "ChildrensEvent",
-   194
+   155
   ],
   [
-   "Waterfall",
-   175
+   "Tour",
+   153
   ],
   [
-   "PigeonLoft",
-   167
+   "OrderedList",
+   153
   ],
   [
-   "Mountain",
-   167
+   "Farmer",
+   148
+  ],
+  [
+   "ConvenientService",
+   147
   ]
  ],
  "classes_vues": [
   [
    "PlaceOfInterest",
-   678667
+   666069
   ],
   [
    "PointOfInterest",
-   678667
+   666069
   ],
   [
    "Accommodation",
-   492402
+   571590
   ],
   [
    "LodgingBusiness",
-   246201
-  ],
-  [
-   "FoodEstablishment",
-   207792
+   285795
   ],
   [
    "RentalAccommodation",
-   193061
+   231616
   ],
   [
    "SelfCateringAccommodation",
-   156008
+   188730
+  ],
+  [
+   "FoodEstablishment",
+   178610
   ],
   [
    "Restaurant",
-   145214
-  ],
-  [
-   "LocalBusiness",
-   113416
+   154658
   ],
   [
    "Product",
-   100482
+   95970
+  ],
+  [
+   "LocalBusiness",
+   89995
   ],
   [
    "SportsAndLeisurePlace",
-   100325
+   83577
   ],
   [
    "CulturalSite",
-   72882
-  ],
-  [
-   "Store",
-   69406
+   66538
   ],
   [
    "ConvenientService",
-   56367
-  ],
-  [
-   "ActivityProvider",
-   53897
+   58738
   ],
   [
    "Hotel",
-   53748
+   55520
+  ],
+  [
+   "Store",
+   53660
+  ],
+  [
+   "ActivityProvider",
+   49120
   ],
   [
    "BoutiqueOrLocalShop",
-   36777
-  ],
-  [
-   "HotelTrade",
-   27443
+   41569
   ],
   [
    "Guesthouse",
-   27365
+   31582
   ],
   [
    "BedAndBreakfast",
-   27365
+   31582
   ],
   [
-   "TastingProvider",
-   22572
+   "HotelTrade",
+   28366
   ],
   [
    "AccommodationProduct",
-   21433
-  ],
-  [
-   "FastFoodRestaurant",
-   17402
+   23027
   ],
   [
    "CampingAndCaravanning",
-   17145
+   18230
+  ],
+  [
+   "FastFoodRestaurant",
+   17962
   ],
   [
    "NaturalHeritage",
-   15168
+   17697
   ],
   [
    "Landform",
-   15168
+   17697
   ],
   [
-   "PicnicArea",
-   15141
-  ],
-  [
-   "Museum",
-   14114
-  ],
-  [
-   "ReligiousSite",
-   13890
-  ],
-  [
-   "HotelRestaurant",
-   13131
+   "TastingProvider",
+   17164
   ],
   [
    "BrasserieOrTavern",
-   13127
+   15156
+  ],
+  [
+   "Museum",
+   14416
   ],
   [
    "House",
-   12750
+   13770
   ],
   [
-   "Visit",
-   12557
+   "HotelRestaurant",
+   13475
   ],
   [
-   "CraftsmanShop",
-   12328
-  ],
-  [
-   "ServiceProvider",
-   12106
+   "PicnicArea",
+   13223
   ],
   [
    "LocalProductsShop",
-   11720
+   12929
   ],
   [
    "TouristInformationCenter",
-   11686
+   12408
   ],
   [
-   "Camping",
-   10199
+   "ServiceProvider",
+   12335
   ],
   [
-   "Practice",
-   10035
+   "ReligiousSite",
+   12106
   ],
   [
-   "CollectiveAccommodation",
-   9854
-  ],
-  [
-   "Transport",
-   9021
+   "Visit",
+   10912
   ],
   [
    "CafeOrTeahouse",
-   8417
+   10803
   ],
   [
    "CafeOrCoffeeShop",
-   8417
+   10803
   ],
   [
-   "Library",
-   8396
+   "Practice",
+   10000
   ],
   [
-   "Producer",
-   7909
+   "Camping",
+   9688
+  ],
+  [
+   "CollectiveAccommodation",
+   9440
   ],
   [
    "LeisureSportActivityProvider",
-   7690
-  ],
-  [
-   "Church",
-   7518
-  ],
-  [
-   "BistroOrWineBar",
-   7380
-  ],
-  [
-   "Winery",
-   7380
+   8399
   ],
   [
    "EntertainmentAndEvent",
-   7377
+   8114
   ],
   [
    "Event",
-   7377
+   8114
   ],
   [
-   "RemarkableBuilding",
-   7309
-  ],
-  [
-   "TechnicalHeritage",
-   6693
-  ],
-  [
-   "ParkAndGarden",
-   6374
-  ],
-  [
-   "Park",
-   6374
+   "CraftsmanShop",
+   8113
   ],
   [
    "CamperVanArea",
-   6349
+   8011
   ],
   [
-   "Tour",
-   5972
+   "Producer",
+   7925
   ],
   [
-   "OrderedList",
-   5972
+   "RemarkableBuilding",
+   7834
   ],
   [
-   "CityHeritage",
-   5788
+   "Transport",
+   7130
+  ],
+  [
+   "BistroOrWineBar",
+   6817
+  ],
+  [
+   "Winery",
+   6817
+  ],
+  [
+   "TechnicalHeritage",
+   6624
+  ],
+  [
+   "ParkAndGarden",
+   6497
+  ],
+  [
+   "Park",
+   6497
   ],
   [
    "Apartment",
-   5588
+   6098
   ],
   [
-   "Rental",
-   5582
+   "Church",
+   5575
   ],
   [
    "EquipmentRentalShop",
-   5189
-  ],
-  [
-   "Parking",
-   4737
+   4997
   ],
   [
    "LocalTouristOffice",
-   4274
+   4893
   ],
   [
    "MovieTheater",
-   4065
+   4340
   ],
   [
    "Cinema",
-   4065
+   4340
   ],
   [
-   "CivicStructure",
-   3966
+   "Library",
+   4294
   ],
   [
-   "WalkingTour",
-   3756
-  ],
-  [
-   "MedicalPlace",
-   3702
-  ],
-  [
-   "PlayArea",
-   3445
-  ],
-  [
-   "EquestrianCenter",
-   3372
+   "CityHeritage",
+   4160
   ],
   [
    "CulturalEvent",
-   3233
+   3610
+  ],
+  [
+   "Parking",
+   3579
   ],
   [
    "Castle",
-   3141
+   3558
   ],
   [
-   "BarOrPub",
-   3132
+   "MedicalPlace",
+   3524
   ],
   [
-   "HolidayResort",
-   3077
+   "Rental",
+   3378
   ],
   [
-   "Tasting",
-   3018
-  ],
-  [
-   "StopOverOrGroupLodge",
-   2942
-  ],
-  [
-   "Beach",
-   2694
-  ],
-  [
-   "Bakery",
-   2678
-  ],
-  [
-   "TrainStation",
-   2580
-  ],
-  [
-   "InterpretationCentre",
-   2575
-  ],
-  [
-   "EducationalTrail",
-   2562
-  ],
-  [
-   "SwimmingPool",
-   2560
-  ],
-  [
-   "GolfCourse",
-   2448
-  ],
-  [
-   "EquipmentRental",
-   2414
+   "CivicStructure",
+   3339
   ],
   [
    "Swamp",
-   2407
+   3173
+  ],
+  [
+   "BarOrPub",
+   3058
+  ],
+  [
+   "Tasting",
+   3036
+  ],
+  [
+   "StopOverOrGroupLodge",
+   2977
+  ],
+  [
+   "PlayArea",
+   2953
+  ],
+  [
+   "EquestrianCenter",
+   2918
+  ],
+  [
+   "HolidayResort",
+   2825
+  ],
+  [
+   "Bocage",
+   2787
+  ],
+  [
+   "InterpretationCentre",
+   2544
+  ],
+  [
+   "Tour",
+   2505
+  ],
+  [
+   "OrderedList",
+   2505
+  ],
+  [
+   "Beach",
+   2412
+  ],
+  [
+   "SwimmingPool",
+   2388
   ],
   [
    "Theater",
    2377
   ],
   [
-   "DefenceSite",
-   2311
+   "TrainStation",
+   2316
   ],
   [
-   "Festival",
-   2224
+   "GolfCourse",
+   2264
   ],
   [
-   "PointOfView",
-   2190
+   "Bakery",
+   2238
   ],
   [
-   "RemembranceSite",
-   2169
-  ],
-  [
-   "Cellar",
-   2122
-  ],
-  [
-   "EquipmentRepairShop",
-   2009
-  ],
-  [
-   "NonHousingRealEstateRental",
-   1994
-  ],
-  [
-   "GroupLodging",
-   1989
-  ],
-  [
-   "AccompaniedPractice",
-   1964
-  ],
-  [
-   "Chapel",
-   1955
-  ],
-  [
-   "GourmetRestaurant",
-   1951
-  ],
-  [
-   "TennisComplex",
-   1754
-  ],
-  [
-   "Bocage",
-   1746
-  ],
-  [
-   "LeisureComplex",
-   1725
+   "EducationalTrail",
+   2145
   ],
   [
    "RemarkableHouse",
-   1640
+   2136
   ],
   [
-   "TaxiCompany",
-   1608
+   "DefenceSite",
+   2109
   ],
   [
-   "CulturalActivityProvider",
-   1603
+   "Chapel",
+   2043
   ],
   [
-   "ArtGalleryOrExhibitionGallery",
-   1569
+   "RemembranceSite",
+   1960
   ],
   [
-   "HealthcareProfessional",
-   1538
+   "GourmetRestaurant",
+   1948
   ],
   [
-   "Hostel",
-   1516
+   "AccompaniedPractice",
+   1915
   ],
   [
-   "NightClub",
-   1506
+   "Cellar",
+   1882
   ],
   [
-   "ArcheologicalSite",
-   1497
+   "EquipmentRepairShop",
+   1837
   ],
   [
-   "BoulesPitch",
-   1466
+   "EquipmentRental",
+   1783
+  ],
+  [
+   "PointOfView",
+   1776
   ],
   [
    "Farm",
-   1445
-  ],
-  [
-   "CyclingTour",
-   1359
-  ],
-  [
-   "SightseeingBoat",
-   1352
-  ],
-  [
-   "FreePractice",
-   1254
-  ],
-  [
-   "Course",
-   1226
-  ],
-  [
-   "ThemePark",
-   1219
-  ],
-  [
-   "AmusementPark",
-   1219
-  ],
-  [
-   "MilitaryCemetery",
-   1176
-  ],
-  [
-   "ElectricVehicleChargingPoint",
-   1151
+   1773
   ],
   [
    "Forest",
-   1071
+   1715
   ],
   [
-   "HolidayCentre",
-   1068
+   "CulturalActivityProvider",
+   1665
+  ],
+  [
+   "Festival",
+   1598
+  ],
+  [
+   "Hostel",
+   1586
   ],
   [
    "Hut",
-   1062
+   1578
   ],
   [
-   "FortifiedSet",
-   1029
+   "LeisureComplex",
+   1561
+  ],
+  [
+   "WalkingTour",
+   1555
+  ],
+  [
+   "GroupLodging",
+   1513
+  ],
+  [
+   "HealthcareProfessional",
+   1449
+  ],
+  [
+   "SightseeingBoat",
+   1341
+  ],
+  [
+   "TaxiCompany",
+   1336
+  ],
+  [
+   "ThemePark",
+   1320
+  ],
+  [
+   "AmusementPark",
+   1320
+  ],
+  [
+   "ArcheologicalSite",
+   1317
+  ],
+  [
+   "FreePractice",
+   1253
+  ],
+  [
+   "Course",
+   1227
+  ],
+  [
+   "NightClub",
+   1220
+  ],
+  [
+   "TennisComplex",
+   1208
   ],
   [
    "NauticalCentre",
-   994
+   1112
   ],
   [
-   "ClimbingWall",
-   988
+   "Cliff",
+   1075
+  ],
+  [
+   "MilitaryCemetery",
+   1003
+  ],
+  [
+   "Abbey",
+   985
+  ],
+  [
+   "HolidayCentre",
+   979
+  ],
+  [
+   "BoulesPitch",
+   969
+  ],
+  [
+   "Traineeship",
+   952
   ],
   [
    "ShowEvent",
-   957
-  ],
-  [
-   "AntiqueAndSecondhandGoodDealer",
    945
   ],
   [
-   "Stadium",
-   937
-  ],
-  [
-   "StadiumOrArena",
-   937
-  ],
-  [
-   "Ruins",
-   932
-  ],
-  [
-   "Transporter",
-   917
+   "FortifiedCastle",
+   912
   ],
   [
    "IntroductionCourse",
    909
   ],
   [
-   "StreetFood",
-   873
+   "FortifiedSet",
+   906
   ],
   [
-   "Pharmacy",
-   872
+   "AntiqueAndSecondhandGoodDealer",
+   896
   ],
   [
-   "BusinessPlace",
-   864
-  ],
-  [
-   "Traineeship",
-   859
-  ],
-  [
-   "SocialEvent",
-   816
-  ],
-  [
-   "Abbey",
-   799
-  ],
-  [
-   "MiniGolf",
-   780
-  ],
-  [
-   "SaleEvent",
-   774
-  ],
-  [
-   "TeachingFarm",
-   751
-  ],
-  [
-   "TrackRollerOrSkateBoard",
-   750
-  ],
-  [
-   "FortifiedCastle",
-   733
+   "ElectricVehicleChargingPoint",
+   880
   ],
   [
    "IndustrialSite",
-   731
+   871
   ],
   [
-   "Grassland",
-   716
+   "StreetFood",
+   869
   ],
   [
-   "WaterSource",
-   693
-  ],
-  [
-   "TableHoteGuesthouse",
-   691
-  ],
-  [
-   "Marina",
-   682
-  ],
-  [
-   "IceCreamShop",
-   660
-  ],
-  [
-   "Spa",
-   660
-  ],
-  [
-   "DevelopmentCourse",
-   642
-  ],
-  [
-   "ClubOrHolidayVillage",
-   635
-  ],
-  [
-   "Dune",
-   627
-  ],
-  [
-   "DepartmentStore",
-   627
-  ],
-  [
-   "IncomingTravelAgency",
-   607
-  ],
-  [
-   "ChildrensEvent",
-   601
-  ],
-  [
-   "FitnessCenter",
-   596
-  ],
-  [
-   "FitnessPath",
-   591
-  ],
-  [
-   "FarmhouseInn",
-   589
-  ],
-  [
-   "Calvary",
-   566
-  ],
-  [
-   "PublicLavatories",
-   560
-  ],
-  [
-   "Gymnasium",
-   553
-  ],
-  [
-   "Farmer",
-   536
-  ],
-  [
-   "Bridge",
-   527
-  ],
-  [
-   "RiverPort",
-   505
-  ],
-  [
-   "Mill",
-   495
-  ],
-  [
-   "BowlingAlley",
-   490
-  ],
-  [
-   "Fountain",
-   487
-  ],
-  [
-   "Cloister",
-   486
-  ],
-  [
-   "Tower",
-   483
-  ],
-  [
-   "ConventionCentre",
-   480
-  ],
-  [
-   "Casino",
-   478
-  ],
-  [
-   "SportsEvent",
-   475
-  ],
-  [
-   "SelfServiceCafeteria",
-   473
-  ],
-  [
-   "SportsClub",
-   446
-  ],
-  [
-   "WashHouse",
-   441
+   "TeachingFarm",
+   860
   ],
   [
    "Airport",
-   440
+   830
   ],
   [
-   "Cliff",
-   434
+   "Ruins",
+   820
   ],
   [
-   "BalneotherapyCentre",
-   430
+   "ChildrensEvent",
+   776
   ],
   [
-   "Lake",
-   419
+   "Pharmacy",
+   772
   ],
   [
-   "RoadTour",
-   402
+   "MiniGolf",
+   763
   ],
   [
-   "Zoo",
-   399
+   "SocialEvent",
+   744
   ],
   [
-   "ZooAnimalPark",
-   399
+   "Spa",
+   714
   ],
   [
-   "Guinguette",
-   386
+   "WaterSource",
+   678
   ],
   [
-   "ShoppingCentreAndGallery",
-   384
+   "ArtGalleryOrExhibitionGallery",
+   665
   ],
   [
-   "TouristTrain",
-   383
+   "DevelopmentCourse",
+   643
+  ],
+  [
+   "TheaterEvent",
+   638
+  ],
+  [
+   "Marina",
+   608
+  ],
+  [
+   "IceCreamShop",
+   588
+  ],
+  [
+   "SelfServiceCafeteria",
+   584
+  ],
+  [
+   "Transporter",
+   578
+  ],
+  [
+   "FarmhouseInn",
+   572
+  ],
+  [
+   "TrackRollerOrSkateBoard",
+   572
+  ],
+  [
+   "Grassland",
+   555
+  ],
+  [
+   "IncomingTravelAgency",
+   553
   ],
   [
    "YouthHostelAndInternationalCenter",
-   374
+   548
+  ],
+  [
+   "Dune",
+   548
   ],
   [
    "PigeonLoft",
-   363
+   546
   ],
   [
-   "Racetrack",
-   363
+   "Tower",
+   543
+  ],
+  [
+   "PublicLavatories",
+   539
+  ],
+  [
+   "Farmer",
+   534
+  ],
+  [
+   "Valley",
+   534
+  ],
+  [
+   "ClubOrHolidayVillage",
+   528
+  ],
+  [
+   "BusinessPlace",
+   516
+  ],
+  [
+   "Casino",
+   496
+  ],
+  [
+   "DepartmentStore",
+   479
+  ],
+  [
+   "ClimbingWall",
+   478
+  ],
+  [
+   "Gymnasium",
+   472
+  ],
+  [
+   "Calvary",
+   469
+  ],
+  [
+   "NonHousingRealEstateRental",
+   460
+  ],
+  [
+   "Cloister",
+   453
+  ],
+  [
+   "FitnessPath",
+   444
+  ],
+  [
+   "Guinguette",
+   440
+  ],
+  [
+   "Stadium",
+   432
+  ],
+  [
+   "StadiumOrArena",
+   432
+  ],
+  [
+   "Mill",
+   427
+  ],
+  [
+   "SaleEvent",
+   424
+  ],
+  [
+   "SportsEvent",
+   422
+  ],
+  [
+   "CyclingTour",
+   412
+  ],
+  [
+   "Lake",
+   409
+  ],
+  [
+   "SportsClub",
+   404
+  ],
+  [
+   "BowlingAlley",
+   398
+  ],
+  [
+   "NaturalPark",
+   398
+  ],
+  [
+   "FitnessCenter",
+   388
+  ],
+  [
+   "Bridge",
+   373
+  ],
+  [
+   "BalneotherapyCentre",
+   366
   ],
   [
    "Trader",
@@ -1258,45 +1225,75 @@
   ],
   [
    "Brewery",
-   362
+   361
   ],
   [
-   "Market",
-   360
+   "WashHouse",
+   359
+  ],
+  [
+   "TouristTrain",
+   356
   ],
   [
    "MultiActivity",
-   352
+   356
   ],
   [
-   "RacingCircuit",
-   347
-  ],
-  [
-   "TheaterEvent",
-   346
+   "Fountain",
+   351
   ],
   [
    "FirstPractice",
-   345
+   344
+  ],
+  [
+   "ServiceArea",
+   340
   ],
   [
    "CampingCar",
    338
   ],
   [
-   "FarmCamping",
-   337
+   "Cathedral",
+   333
   ],
   [
-   "ServiceArea",
-   337
+   "Zoo",
+   328
+  ],
+  [
+   "ZooAnimalPark",
+   328
+  ],
+  [
+   "Racetrack",
+   327
+  ],
+  [
+   "ScreeningEvent",
+   326
+  ],
+  [
+   "FarmCamping",
+   325
+  ],
+  [
+   "KidsClub",
+   315
+  ],
+  [
+   "Monastery",
+   313
+  ],
+  [
+   "CivilCemetery",
+   300
   ],
   [
    "Pond",
-   316
+   297
   ]
- ],
- "osm_en_cache": 17144,
- "osm_carreaux": "53/53"
+ ]
 }
