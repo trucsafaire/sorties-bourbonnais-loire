@@ -1,126 +1,126 @@
 {
- "maj": "2026-12-26",
+ "maj": "2026-12-27",
  "par_type": {
-  "culture": 18438,
-  "spectacle": 17792,
-  "fete": 36440,
-  "sport": 6598,
-  "famille": 3194,
-  "brocante": 425,
-  "(Paris open data)": 2960,
-  "(OpenAgenda)": 31764,
-  "(sources complémentaires)": 10395
+  "culture": 18269,
+  "sport": 6350,
+  "fete": 36128,
+  "famille": 3155,
+  "spectacle": 17693,
+  "brocante": 423,
+  "(Paris open data)": 2954,
+  "(OpenAgenda)": 31513,
+  "(sources complémentaires)": 10102
  },
  "ecartes": {
-  "passé ou sans date": 19769,
-  "trop lointain": 22500,
-  "doublon": 79773,
-  "sans commune": 7,
+  "passé ou sans date": 19786,
+  "trop lointain": 22409,
+  "doublon": 78673,
   "coordonnées incohérentes": 40,
+  "sans commune": 7,
   "annulée ou reportée": 24,
+  "position replacée au centre de la commune": 91,
   "position hors du département": 56,
-  "position replacée au centre de la commune": 90,
-  "lien de billetterie reconnu": 46,
   "identifiant rendu unique": 20,
+  "lien de billetterie reconnu": 46,
   "date de fin incohérente retirée": 6,
-  "coordonnées corrigées (centre de la commune)": 90
+  "coordonnées corrigées (centre de la commune)": 89
  },
  "classes": [
   [
-   "PointOfInterest",
-   37768
-  ],
-  [
    "EntertainmentAndEvent",
-   37768
+   37449
   ],
   [
    "Event",
-   37768
+   37449
+  ],
+  [
+   "PointOfInterest",
+   37449
   ],
   [
    "CulturalEvent",
-   22528
+   22342
   ],
   [
    "SportsEvent",
-   7102
+   7051
   ],
   [
    "ShowEvent",
-   6465
+   6431
   ],
   [
    "SocialEvent",
-   5556
+   5502
   ],
   [
    "SaleEvent",
-   5429
+   5372
   ],
   [
    "Market",
-   4267
+   4203
   ],
   [
    "MusicEvent",
-   4154
+   4106
   ],
   [
    "Concert",
-   4098
+   4050
   ],
   [
    "LocalAnimation",
-   3758
+   3726
   ],
   [
    "Product",
-   2954
+   2918
   ],
   [
    "TheaterEvent",
-   2909
-  ],
-  [
-   "ExhibitionEvent",
-   2591
+   2904
   ],
   [
    "Exhibition",
-   2591
+   2574
+  ],
+  [
+   "ExhibitionEvent",
+   2574
   ],
   [
    "TraditionalCelebration",
-   2563
+   2542
   ],
   [
    "ChildrensEvent",
-   2366
+   2342
   ],
   [
    "Visit",
-   1797
+   1766
   ],
   [
    "PlaceOfInterest",
-   1484
+   1470
   ],
   [
    "Practice",
-   1193
+   1188
   ],
   [
    "Traineeship",
-   1108
+   1102
   ],
   [
    "SportsCompetition",
-   1077
+   1081
   ],
   [
    "Conference",
-   976
+   975
   ],
   [
    "Rambling",
@@ -128,59 +128,59 @@
   ],
   [
    "SportsAndLeisurePlace",
-   802
+   796
   ],
   [
    "ScreeningEvent",
-   771
-  ],
-  [
-   "Game",
-   705
+   760
   ],
   [
    "Festival",
-   701
+   697
+  ],
+  [
+   "Game",
+   696
   ],
   [
    "BusinessEvent",
-   663
+   656
   ],
   [
    "CulturalSite",
-   632
+   625
   ],
   [
    "FairOrShow",
-   485
+   487
   ],
   [
    "Theater",
-   331
+   329
   ],
   [
    "Reading",
    308
   ],
   [
-   "Cinema",
-   275
+   "MovieTheater",
+   272
   ],
   [
-   "MovieTheater",
-   275
+   "Cinema",
+   272
   ],
   [
    "TechnicalHeritage",
-   168
-  ],
-  [
-   "VisualArtsEvent",
-   168
+   167
   ],
   [
    "BricABrac",
-   159
+   166
+  ],
+  [
+   "VisualArtsEvent",
+   164
   ],
   [
    "Carnival",
@@ -188,23 +188,23 @@
   ],
   [
    "ActivityProvider",
-   152
-  ],
-  [
-   "CulturalActivityProvider",
-   147
+   151
   ],
   [
    "GarageSale",
+   150
+  ],
+  [
+   "CulturalActivityProvider",
    146
   ],
   [
-   "Parade",
-   112
+   "OpenDay",
+   110
   ],
   [
-   "OpenDay",
-   108
+   "Parade",
+   104
   ],
   [
    "Landform",
@@ -236,18 +236,14 @@
   ],
   [
    "Rally",
-   52
+   53
   ],
   [
    "ReligiousEvent",
-   51
+   46
   ],
   [
-   "LocalBusiness",
-   27
-  ],
-  [
-   "LodgingBusiness",
+   "RentalAccommodation",
    26
   ],
   [
@@ -255,12 +251,12 @@
    26
   ],
   [
-   "RentalAccommodation",
+   "LodgingBusiness",
    26
   ],
   [
-   "Commemoration",
-   21
+   "LocalBusiness",
+   26
   ],
   [
    "Tasting",
@@ -272,6 +268,10 @@
   ],
   [
    "Competition",
+   20
+  ],
+  [
+   "Commemoration",
    19
   ],
   [
@@ -280,15 +280,15 @@
   ],
   [
    "Store",
-   18
+   17
   ],
   [
    "CraftsmanShop",
-   16
+   15
   ],
   [
    "Harvest",
-   15
+   14
   ],
   [
    "Course",
@@ -299,19 +299,23 @@
    10
   ],
   [
+   "Tour",
+   10
+  ],
+  [
    "OrderedList",
    10
   ],
   [
-   "Tour",
-   10
+   "ArtistSigning",
+   8
   ],
   [
    "LeisureComplex",
    8
   ],
   [
-   "ArtistSigning",
+   "EquipmentRental",
    8
   ],
   [
@@ -319,15 +323,11 @@
    8
   ],
   [
-   "ServiceProvider",
-   8
-  ],
-  [
    "Rental",
    8
   ],
   [
-   "EquipmentRental",
+   "ServiceProvider",
    8
   ],
   [
@@ -339,26 +339,26 @@
    4
   ],
   [
-   "FoodEstablishment",
+   "Guinguette",
    3
   ],
   [
-   "Guinguette",
+   "FoodEstablishment",
    3
   ]
  ],
- "total": 82887,
+ "total": 82018,
  "rotation": {
   "paris-marches": {
-   "en_cache": 443,
+   "en_cache": 405,
    "jour": "lundi"
   },
   "62-pas-de-calais": {
-   "en_cache": 349,
+   "en_cache": 343,
    "jour": "mardi"
   },
   "63-clermont": {
-   "en_cache": 287,
+   "en_cache": 286,
    "jour": "mercredi"
   },
   "38-isere-musees": {
@@ -366,29 +366,29 @@
    "jour": "jeudi"
   },
   "06-nice": {
-   "en_cache": 145,
+   "en_cache": 141,
    "jour": "vendredi"
   },
   "92-gpso": {
-   "rafraichi": "2026-12-26",
-   "n": 18,
    "en_cache": 18,
    "jour": "samedi"
   },
   "idf-nature": {
+   "rafraichi": "2026-12-27",
+   "n": 0,
    "en_cache": 0,
    "jour": "dimanche"
   },
   "occitanie": {
-   "en_cache": 458,
+   "en_cache": 455,
    "jour": "lundi"
   },
   "34-herault": {
-   "en_cache": 4018,
+   "en_cache": 3952,
    "jour": "mardi"
   },
   "pays-de-la-loire": {
-   "en_cache": 7863,
+   "en_cache": 7642,
    "jour": "mercredi"
   },
   "31-toulouse-culture": {
@@ -396,7 +396,7 @@
    "jour": "jeudi"
   },
   "31-toulouse-marches": {
-   "en_cache": 294,
+   "en_cache": 270,
    "jour": "vendredi"
   }
  },
